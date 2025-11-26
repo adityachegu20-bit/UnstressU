@@ -1,0 +1,85 @@
+/* GENERAL PAGE STYLE */
+body {
+  background-color: #f4f7fb;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* PAGE CONTAINER */
+.container {
+  width: 85%;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* HEADER */
+header {
+  background-color: #3f6ab1;
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 30px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+}
+
+/* NAVIGATION BAR */
+nav {
+  background-color: white;
+  padding: 15px 0;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+  z-index: 10;
+}
+
+/* HYPERLINK BUTTONS */
+nav a {
+  display: inline-block;
+  margin: 0 20px;
+  padding: 10px 18px;
+  background-color: #e8efff;
+  color: #355c9c;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.25s ease;
+  border: 2px solid transparent;
+}
+
+/* LINK HOVER ANIMATION */
+nav a:hover {
+  background-color: white;
+  border-color: #3f6ab1;
+  color: #3f6ab1;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  transform: translateY(-2px);
+}
+
+/* HEADERS */
+h1, h2 {
+  text-align: center;
+  color: #29456d;
+  margin-top: 40px;
+}
+
+/* MAIN TEXT SECTIONS */
+p, ul {
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 85%;
+  max-width: 850px;
+  margin: 20px auto;
+  font-size: 18px;
+  line-height: 1.7;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+li {
+  margin-bottom: 10px;
+}
